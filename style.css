@@ -1,0 +1,26 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+table{
+    border-collapse: collapse;
+    border: 2px solid black;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+}
+td,th{
+    border:1px solid rgb(126, 124, 124);
+    padding: 20px 20px;
+}
+th{
+    background-color: rgb(187, 185, 185);
+}
+tr:nth-child(even) td{
+    background-color: rgb(232, 230, 230);
+}
+tr:nth-child(odd) td{
+    background-color: aliceblue;
+}
+.colum-border{
+    border:2px solid black;
+}
